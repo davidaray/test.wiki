@@ -51,7 +51,7 @@ _Graduate students are responsible for answering ALL questions. Undergraduate st
 *     i. Provide the paths to all assemblies so I can find them.
 * F. For each genome, address the following:
 *     i. How many contigs are produced by each assembly? 
-*     ii. Explain why there are so many more for one type of assembly vs. the other for each genome.
+*     ii. Explain why there are so many more for one type of assembly (short_only) vs. the other (short_long) for each genome.
 *     iii. What is the range of insert lengths for the paired-end libraries for each data set (1st – 99th 
 * percentiles)?
 *     iv. Use the first 3000 bp of the longest contig from each genome and Nucleotide BLAST (https://blast.ncbi.nlm.nih.gov/Blast.cgi) to identify each genome to a likely species. 
