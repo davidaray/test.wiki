@@ -38,8 +38,8 @@ This next set of activities will require a connection to HPCC.
 
 `cd exam2/data`
 
-`head SRX5287350_1.fastq`
-
+`head SRX5287350_1.fastq`  
+ 
      i. What is the quality score of the fifth base in the first read of the file you just examined? 
 
      ii. Using the website linked here (https://www.drive5.com/usearch/manual/quality_score.html), determine the probability of that base call being erroneous.
