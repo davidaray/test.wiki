@@ -57,11 +57,15 @@ _Graduate students are responsible for answering ALL questions. Undergraduate st
 *     iv. Use the first 3000 bp of the longest contig from each genome and Nucleotide BLAST (https://blast.ncbi.nlm.nih.gov/Blast.cgi) to identify each genome to a likely species. 
 *     v. Use Nucleotide BLAST to identify the smallest contig from each ‘short_long’ assembly. What are these smaller contigs?
 
-6*. (10 pts) I’m my grandmother. She was a telephone operator when you used to have to manually switch lines from one slot to another like in the photo below. ![Not my actual grandmother.](http://myweb.ttu.edu/daray/grandmother.png) As my grandmother, I know almost nothing about genomes or genome analysis. Explain to me in 200 words or fewer what a genome is and why it’s difficult to assemble a mammal genome like our own.
+6*. (10 pts) I’m my grandmother. She was a telephone operator when you used to have to manually switch lines from one slot to another like in this photo. 
+
+![Not my actual grandmother.](http://myweb.ttu.edu/daray/grandmother.png) 
+
+As my grandmother, I know almost nothing about genomes or genome analysis. Explain to me in 200 words or fewer what a genome is and why it’s difficult to assemble a mammal genome like our own.
 
 7* (10 pts) Same rules with regard to my grandmother. In 300 words or fewer, explain what RADSeq is and how it works in terms I would understand. During that second explanation, makes sure to include a mention of how sequencing depth makes a difference in interpreting the data.
 
-8*. (10 pts) Read this paper that was published a couple of months ago: https://academic.oup.com/gbe/article/11/8/2306/5536879. I’m my grandmother again. In answer all queries below, speak to me as though I’m her, with a near complete lack of knowledge of genomics. 
+8*. (10 pts) Read this paper that was published a couple of months ago: https://myweb.ttu.edu/daray/Genomes/evz159.pdf. I’m my grandmother again. In answer all queries below, speak to me as though I’m her, with a near complete lack of knowledge of genomics. 
 a.	In fewer than 10 sentences, explain to me what the authors did and why they did it. 
 b.	What does Table 1 describe? 
 c.	If you had to choose one row of Table 1 and describe it as the ‘best’ assembly, which one would you choose and why? (Note: It’s perfectly valid to have a different answer from my own. The trick to getting a good score is explaining WHY you answered the way you did. If you can do that, I don’t care if your answer is different from mine.)
