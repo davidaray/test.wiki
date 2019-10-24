@@ -57,7 +57,7 @@ _Graduate students are responsible for answering ALL questions. Undergraduate st
 *     iv. Use the first 3000 bp of the longest contig from each genome and Nucleotide BLAST (https://blast.ncbi.nlm.nih.gov/Blast.cgi) to identify each genome to a likely species. 
 *     v. Use Nucleotide BLAST to identify the smallest contig from each ‘short_long’ assembly. What are these smaller contigs?
 
-6*. (10 pts) I’m my grandmother. She was a telephone operator when you used to have to manually switch lines from one slot to another like in the photo to the right. ![](myweb.ttu.edu/daray/grandmother.png) As my grandmother, I know almost nothing about genomes or genome analysis. Explain to me in 200 words or fewer what a genome is and why it’s difficult to assemble a mammal genome like our own.
+6*. (10 pts) I’m my grandmother. She was a telephone operator when you used to have to manually switch lines from one slot to another like in the photo below. ![Not my actual grandmother.](http://myweb.ttu.edu/daray/grandmother.png) As my grandmother, I know almost nothing about genomes or genome analysis. Explain to me in 200 words or fewer what a genome is and why it’s difficult to assemble a mammal genome like our own.
 
 7* (10 pts) Same rules with regard to my grandmother. In 300 words or fewer, explain what RADSeq is and how it works in terms I would understand. During that second explanation, makes sure to include a mention of how sequencing depth makes a difference in interpreting the data.
 
