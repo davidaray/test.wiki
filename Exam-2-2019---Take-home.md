@@ -1,14 +1,12 @@
-**Take home exam **
-
 Instructions. Read Carefully.
 
 _We will be using the honor system.  You are expected to work on your own, without the help of any of your classmates.  You may use your notes, slides, tutorials, websites, and any other resources, just not other people._
 
-_You have 47 hours to complete this exam.  I will need to have an e-mail with your answers to the questions below in my inbox on or before 10 am on October 30, 2019 for you to receive full credit (david.4.ray@gmail.com).  For every 10 minutes after that time, you will lose 10% of your final grade on the exam.  I will use the time of receipt in my inbox as the final determination of arrival time.  Return your questions as a Word document with any figures or tables embedded. Include your name in the filename. I suggest you name your files something like. JSmith_Genomics_exam2.doc. You must turn in an electronic version of your answers rather than a hard-copy. It will be examined using a plagiarism detector. _
+_You have 47 hours to complete this exam.  I will need to have an e-mail with your answers to the questions below in my inbox on or before 10 am on October 30, 2019 for you to receive full credit (david.4.ray@gmail.com).  For every 10 minutes after that time, you will lose 10% of your final grade on the exam.  I will use the time of receipt in my inbox as the final determination of arrival time.  Return your questions as a Word document with any figures or tables embedded. Include your name in the filename. I suggest you name your files something like JSmith.Genomics.exam2.doc. You must turn in an electronic version of your answers rather than a hard-copy. It will be examined using a plagiarism detector._
 
-_Pay close attention to the instructions for each section. Make sure to address all parts of each. _
+_Pay close attention to the instructions for each section. Make sure to address all parts of each._
 
-_Graduate students are responsible for addressing ALL parts. Undergraduate students may choose not to responde to any two of the parts labeled with a *._
+_Graduate students are responsible for addressing ALL parts. Undergraduate students may choose not to respond to any two of the parts labeled with a *._
 
 ### 1. (10 pts) 
 AGAGATACCTTAGCTACACGTTACCCAGACTTGGAATCCCAGACTTCGCTAGGTCCAGGCATGATTTGTCACGGAGCGAACATAAGACGGTTCTACCACCGCGAGGGTA. The preceding sequence is a very simple genome that you have been asked to reconstruct using sequencing reads. Answer the following questions and/or complete the tasks.  k=6.
