@@ -70,5 +70,5 @@ a.	In fewer than 10 sentences, explain to me what the authors did and why they d
 b.	What does Table 1 describe? 
 c.	If you had to choose one row of Table 1 and describe it as the ‘best’ assembly, which one would you choose and why? (Note: It’s perfectly valid to have a different answer from my own. The trick to getting a good score is explaining WHY you answered the way you did. If you can do that, I don’t care if your answer is different from mine.)
 
-9*. (10 pts) Explain how Illumina sequencing reads can be used to identify an 500 bp insertion in one organism (with a reference genome assembly) vs. a second individual of the same species that doesn’t have that insertion. 
+9*. (10 pts) Explain how Illumina sequencing reads can be used to identify an 500 bp insertion in one organism (with a reference genome assembly) vs. a second individual of the same species that doesn’t have that insertion. No more than 100 words. Pictures are helpful but only if you explain them with text.
 
