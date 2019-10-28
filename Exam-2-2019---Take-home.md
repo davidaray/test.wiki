@@ -6,7 +6,7 @@ _You have 47 hours to complete this exam.  I will need to have an e-mail with yo
 
 _Pay close attention to the instructions for each section. Make sure to address all parts of each._
 
-_Graduate students are responsible for addressing ALL parts. Undergraduate students may choose not to respond to any two of the parts labeled with a *._
+_Graduate students are responsible for addressing all but one of the *'d questions. Undergraduate students may choose not to respond to any two of the parts labeled with a *._
 
 ### 1. (10 pts) 
 AGAGATACCTTAGCTACACGTTACCCAGACTTGGAATCCCAGACTTCGCTAGGTCCAGGCATGATTTGTCACGGAGCGAACATAAGACGGTTCTACCACCGCGAGGGTA. The preceding sequence is a very simple genome that you have been asked to reconstruct using sequencing reads. Answer the following questions and/or complete the tasks.  k=20.
