@@ -34,7 +34,7 @@ This next set of activities will require a connection to HPCC.
 
 `cp -r /lustre/work/daray/exam2 .`
 
-`cd exam2/data`
+`cd exam2/genome2/data`
 
 `head SRX5287350_1.fastq`  
  
@@ -50,11 +50,11 @@ This next set of activities will require a connection to HPCC.
 
      i. Of the read files present in your /lustre/work/<eraider>/exam2/genome2/data directory, which one(s) are likely to be Illumina and which one(s) are likely to be PacBio? Explain how you know this.
 
-* C. Assemble genome1 using Unicycler and short reads only in a directory called “short_only”.
+* C. Assemble genome1 using Unicycler and short reads only in a directory called “genome1_short_only”.
 
      i. Provide the path to that assembly directory so I can find it.
 
-* D. Assemble genome1 using Unicycler and short reads and one set of long reads in a directory called “short_long”.
+* D. Assemble genome1 using Unicycler and short reads and one set of long reads in a directory called “genome1_short_long”.
      i. Provide the path to that assembly directory so I can find it.
 
 * E. Do the same for genome2.
