@@ -48,7 +48,7 @@ ii. Using the website linked here (https://www.drive5.com/usearch/manual/quality
 
 `head SRX5299461.fastq`
 
-     i. Of the read files present in your /lustre/work/<eraider>/exam2/genome2/data directory, which one(s) are likely to be Illumina and which one(s) are likely to be PacBio? Explain how you know this.
+i. Of the read files present in your /lustre/work/<eraider>/exam2/genome2/data directory, which one(s) are likely to be Illumina and which one(s) are likely to be PacBio? Explain how you know this.
 
 * C. Assemble genome1 using Unicycler and short reads only in a directory called “genome1_short_only”.
 
