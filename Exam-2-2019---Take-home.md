@@ -9,15 +9,15 @@ _Pay close attention to the instructions for each section. Make sure to address 
 _Graduate students are responsible for addressing ALL parts. Undergraduate students may choose not to respond to any two of the parts labeled with a *._
 
 ### 1. (10 pts) 
-AGAGATACCTTAGCTACACGTTACCCAGACTTGGAATCCCAGACTTCGCTAGGTCCAGGCATGATTTGTCACGGAGCGAACATAAGACGGTTCTACCACCGCGAGGGTA. The preceding sequence is a very simple genome that you have been asked to reconstruct using sequencing reads. Answer the following questions and/or complete the tasks.  k=6.
-* A.	List all possible k-mers and k-1-mers and give their multiplicity.
-* B.	With that value of k, what part(s) of this genome will be the hardest to assemble?
+AGAGATACCTTAGCTACACGTTACCCAGACTTGGAATCCCAGACTTCGCTAGGTCCAGGCATGATTTGTCACGGAGCGAACATAAGACGGTTCTACCACCGCGAGGGTA. The preceding sequence is a very simple genome that you have been asked to reconstruct using sequencing reads. Answer the following questions and/or complete the tasks.  k=20.
+* A.	List all possible k-mers and give their multiplicity.
+* B.	With a k of 6, what part(s) of this genome will be the hardest to assemble?
 * C.	Explain why you answered b the way you did.
 * D.	Describe how your answer would be different if k=10.   
 
 ### 2. (10 pts) 
 Answer the following questions about genomic libraries.
-* A. Explain the difference between unpaired shotgun reads, paired end reads, and mate-pair reads from Illumina sequencing. 
+* A. Explain the difference between unpaired shotgun reads, paired-end reads, and mate-pair reads from Illumina sequencing. 
 * B. What’s different about the three sequencing strategies and how are the reads used differently in a genome assembly?
 
 ### 3. (15 pts) 
