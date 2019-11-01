@@ -49,8 +49,24 @@ As you begin working with computers in your research and structuring your data e
 you are looking for be named something else entirely? In the absence of conventions, there's no way to know this except to open every unidentifiable file and check its format by eye. The next section provides a detailed example of how to set up a filesystem that won't have you tearing out your hair looking for a file you know you put there.
 
 Here are some good rules of thumb to follow for file-naming conventions:
-• Files of the same type should have the same extension.
-• Files derived from the same source data should have a common element in their unique names.
-• The unique name should contain as much information as possible about the experiment.
-• Filenames should be as short as is possible without compromising uniqueness.
+* Files of the same type should have the same extension.
+* Files derived from the same source data should have a common element in their unique names.
+* The unique name should contain as much information as possible about the experiment.
+* Filenames should be as short as is possible without compromising uniqueness.
+
+You'll probably encounter preestablished conventions for file naming in your work. For instance, if you begin working with protein sequence and structure datafiles, you will find that families of files with the same format have common extensions. You may find that others in your group have established local conventions for certain kinds of data files and results. You should attempt to follow any known conventions. Some typical file naming conventions we'll use are:
+* .fa - fasta formatted sequence files
+* .fq - fastq files that have sequence data and quality scores
+* .txt - plain text files
+* .sh - shell scripts
+* .gz - compressed files
+
+### Structuring a project: an example
+
+In a typical genome sequencing and assembly project you will encounter several file types. For example, you may want to keep a record of the sample origination information in a spreadsheet (.xlsx). That could be kept in an 'info' directory. Then, after getting the initial sequencing reads, you would want to store those in a 'raw_reads' directory. The reads will eventually be assembled into an assembly but you may use multiple assemblers and/or perform multiple assemblies using any one assembler. Thus, you should have an 'assemblies' directory and any subdirectories might reflect the different assembly methods you used within them. Once you decide on an assembly to use for downstream analyses, you will want to keep those files in a relevant directory called 'data_analysis'. Finally, you will likely be writing several scripts to use fo r your assemblies and analyses. Thus, you will want to store them in a 'scripts' directory. Overall, it may look something like this:
+
+
+
+
+
 
