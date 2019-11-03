@@ -63,9 +63,9 @@ i. Of all of the read files present in your /lustre/work/<eraider>/exam2/genome2
 
 * F.	For each genome, address the following:
 
-     i. How many contigs are produced by each assembly? 
+     i. How many fragments are present in the final assembly file? 
 
-     ii. Explain why there are so many more for one type of assembly (short_only) vs. the other (short_long) for each genome.
+     ii. Explain why there are so many more fragments for one type of assembly (short_only) vs. the other (short_long) for each genome.
 
      iii. What is the range of insert lengths for the paired-end libraries for each data set (1st – 99th percentiles)?
 
