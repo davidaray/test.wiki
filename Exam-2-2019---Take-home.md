@@ -69,9 +69,9 @@ i. Of all of the read files present in your /lustre/work/<eraider>/exam2/genome2
 
      iii. What is the range of insert lengths for the paired-end libraries for each data set (1st – 99th percentiles)?
 
-     iv. Use the first 3000 bp of the longest contig from each genome and Nucleotide BLAST (https://blast.ncbi.nlm.nih.gov/Blast.cgi) to identify each genome to a likely species. 
+     iv. Use the first 3000 bp of the longest fragment from each genome assembly and Nucleotide BLAST (https://blast.ncbi.nlm.nih.gov/Blast.cgi) to identify each genome to a likely species. 
 
-     v. Use Nucleotide BLAST to identify the smallest contig from each ‘short_long’ assembly. What are these smaller contigs?
+     v. Use Nucleotide BLAST to identify the smallest fragment from each ‘short_long’ assembly.fasta. What are these smaller fragments?
 
 ### 6*. (10 pts) 
 I’m my grandmother. She was a telephone operator when you used to have to manually switch lines from one slot to another like in this photo. 
