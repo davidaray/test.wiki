@@ -1,6 +1,6 @@
 ## Instructions. Read Carefully.
 
-_We will be using the honor system.  You are expected to work on your own, without the help of any of your classmates.  You may use your notes, slides, tutorials, websites, and any other resources, just not other people._
+_We will be using the honor system.  You are expected to work primarily on your own. However, I'll be happy to allow some level of discussion with you classmates and with me on the 'general' slack channel.  You may use your notes, slides, tutorials, websites, and any other resources._
 
 _You have until 10 am Friday (12/6/2019) to complete this exam.  I will need to have an e-mail with your answers to the questions below in my inbox on or before that time for you to receive full credit (david.4.ray@gmail.com).  For every 10 minutes after that time, you will lose 10% of your final grade on the exam.  I will use the time of receipt in my inbox as the final determination of arrival time.  Return your questions as a Word document with any figures or tables embedded. Include your name in the filename. I suggest you name your files something like JSmith.Genomics.exam2.doc. You must turn in an electronic version of your answers rather than a hard-copy. It will be examined using a plagiarism detector._
 
