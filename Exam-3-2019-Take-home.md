@@ -72,4 +72,4 @@ You have just assembled a previously unexamined eukaryotic genome, how would you
 
 ### 10. (10 pts)
 
-There is a spreadsheet linked here (http://myweb.ttu.edu/daray/Genomics/fragment_lengths.xlsx) that lists the 171 contigs from a genome assembly and their lengths. Using the data in the spreadsheet, calculate the N50 for this genome assembly. Explain how you got your answer.
+There is a spreadsheet linked here (myweb.ttu.edu/daray/Genomics/fragment_lengths.xlsx) that lists the 171 contigs from a genome assembly and their lengths. Using the data in the spreadsheet, calculate the N50 for this genome assembly. Explain how you got your answer.
