@@ -64,7 +64,7 @@ Create a directory at `/lustre/work/<eraider>/exam3/question7`. I've used SRA to
 
 ### 8. (10 pts)
 
-A .vcf file from 23&Me can be found in /lustre/work/daray/exam3/snpdata. Examine that file and answer the following questions. **A)** For this individual, what is the ID of the SNP at position 231963491 on chromosome 1. What is the genotype at this position in the human reference assembly vs. the genotype of this person? Use https://www.snpedia.com/index.php/SNPedia to investigate the SNP at this position and tell me what relationship this SNP has to human biology. **B)** Find SNP rs4402960. What is this person's genotype at this position? Where does this SNP lie in the human genome? What does this genotype suggest for this person's likelihood of developing diabetes?
+A .vcf file from 23&Me can be found in /lustre/work/daray/exam3/snpdata. Examine that file and answer the following questions. **A)** For this individual, what is the ID of the SNP at position 231963491 on chromosome 1. What is the genotype at this position in the human reference assembly. The genotype of this person? Use https://www.snpedia.com/index.php/SNPedia to investigate the SNP at this position and tell me what relationship this SNP has to human biology. **B)** Find SNP rs4402960. What is this person's genotype at this position? Where does this SNP lie in the human genome? What does this genotype suggest for this person's likelihood of developing diabetes?
 
 ### 9. (10 pts)
 
