@@ -158,3 +158,199 @@ _Status line_ This mode is for issuing longer, more complex commands. To reach s
 
 Here are some of the most useful vim command-mode commands:
 
+_h,j, k, l_ Moves the cursor around in your file character-by-character or line-by-line. It's sort of like a pre-joystick video game: "h" moves you to the left, "l" to the right, "j" moves you down a line, and "k" up a line. On most systems, the arrow keys on your keyboard will also work to move you around within _vim_.
+
+_w,b_ Moves the cursor forward ("w") or back ("b") by one word in the text. Words are delimited by whitespace.
+
+_), (_ Moves the cursor forward")" or back"(" by one sentence in the text. Sentences are recognized as sequences of words terminated by an end-of-sentence character(. ? !).
+
+_a, A, i, I, o, O_ Initiates the insertion of text. "a" and "A" insert text after the cursor and at the end of the current
+line, respectively. "i" and "I" insert text before the cursor and at the beginning of the current line. "o" and "O" open a blank line below or above the current line, respectively, and begin inserting text on the new line.
+
+_x,X_ Deletes the text under the cursor or before the cursor, respectively. Preceded by an integer number, they delete that number of characters after or preceding the cursor.
+
+_s, s_ Substitutes for the character under the cursor or for the current line, respectively, by deleting the character either under the cursor or the line and initiating insertion of text in place of the deleted character. Preceded by an integer number, "s" replaces that number of characters with the new text, and "S" replaces the specified number of lines.
+
+Here are some of the most useful vim status line mode commands:
+
+_:wq_ Saves changes to the file and quits the editing session. ":w" can be used by itself or with the name of the file to write to. ":q!" exits the session without saving changes.
+
+_r]_ Followed by a filename, inserts the entire text of the named file. 
+
+_:g/pattern/s//replacement/g_ Searches for and replaces pattern with replacement throughout the buffer. If the trailing "g" is left off, only the first occurrence of the pattern in any line is replaced.
+
+## Transformations and Filters
+
+Filters are programs that take input data and transform it to produce output. They can accomplish tasks - such as extracting parts of files - that word processing and spreadsheet applications can't. A transformation involves a simple manipulation of the data format, or selection of specified lines or fields from the data. In this section, we discuss some of the more commonly used filters that are part of Unix. These filters can read from standard input and writing to standard output, allowing you to combine them and produce fairly complex transformations.
+
+### Extracting the Beginning of a File with head
+
+Usage: `head -number files`
+
+Say you have a program that spits out a lengthy datafile that has several different tables of information concatenated together. Leaving aside the question of why anyone would write a program that creates such difficult output, there are commands that allow you to work with such data, and you need to know them. _head _is one such command.
+
+By default, _head _sends the top 10 lines of the specified file or files to standard output. Checking the head of a file this way is an easy way to see if there's something in the file without opening it using an editor or doing a full cat of the file.
+
+With the _-number_ flag, _head _becomes a tool for selecting a specified number of records from the top of a file. Combinations of _head _and _tail _commands can extract any set of lines from a file provided that you know their location in the file.
+
+### Extracting the End of a File with tail
+
+Usage: _tail [ -f] -number files_
+
+The _tail _command outputs the last 10 lines of a file by default, or the last _number _lines of the file if specified. With the _-f_ option, tail gives constantly updated output of the last few lines in the file. This provides a way to monitor what is being added to a text output file as it's written by another program.
+
+### Splitting Files with split and csplit
+
+Usage: `split -[options] filename`
+
+Usage: `csplit -[options ] file criteria`
+
+The _split _command allows you to break up an existing file into smaller files of a specified size. Each file produced is uniquely named with a suffix (aa, ab ... az, ha, etc.). The options to split are:
+
+_-l lines_ Splits the file into subfiles of length lines
+
+_-a length_ Uses length letters to form suffixes
+
+If you have a file called _big-meereat.txt_ and you want to split it into subfiles of length 100 lines using single-letter suffixes and writing the files out to subfiles named _meercat.*_, the command form of the split command is:
+
+`split -l 100 -a 1 big-meercat.txt meercat.`
+
+_csplit _also splits files into subfiles, but is somewhat more flexible than _split_, because it allows the use of criteria other than number of lines or bytes for splitting. Here are csplit's options:
+
+_-f prefix_ Uses the specified file prefix to form subfile names
+
+_-n length_ Uses suffixes of a specified length to form subfile names; subfile suffixes are made up of numbers rather than letters
+
+Split criteria are formed in two ways: either a regular expression is supplied as the criterion, possibly modified by an offset, or a number of lines can be specified. 
+
+A biological sequence database in FASTA format may contain many records of the form:
+
+* >identifying header information
+* PROTEINORNUCLEICACIDSEQUENCEDATA
+
+The _csplit _command can split such a database into individual sequence files using the command:
+
+`csplit -f dbrecord. -n 6 fastadbfile /^>/`
+
+The file is split into numbered subfiles, each containing a single sequence.
+
+### Separating File Components with cut
+
+Usage: _cut -c list filenames_
+
+or _cut -f list -d delim -s file_
+
+The _cut _command outputs selected parts of each line of an input file. A line in a file is simply any stretch of characters that ends with a specific delimiter; a delimiter is a special nontext character an operating system or program recognizes. Lines in files are terminated with an EOL (end-of-line) character; files themselves are terminated with an EOF (end-of-file) character. These characters are usually invisible to you when you're working with the file, but they are important in how a file is treated by programs that read it.
+
+For example, say you have a file called _sequence_data.txt_ that contains the following:
+
+_ATC TAC_
+_ATG CCC_
+_GAT TCC_
+
+Here's how to use cut to output the first character of each line in the file:
+
+`cut -c 1 sequence_data.txt`
+* A
+* A
+* G
+And here's how to output only the second column (field 2) of the file:
+
+`cut -f 2 sequence_dat.txt`
+* TAC
+* CCC
+* TCC
+
+Portions of each defined line can be selected by character number in the line with the _-c_ option, or by field with the _-f_ option. Fields are stretches of characters within a line that are defined by delimiters. The most obvious delimiter for use within the text of a file is simply the space character, but other characters can be used as well. Fields are different from columns, which are strictly defined by numbering each character in the input line.
+
+The list argument specifies the range of each line, whether in characters or in fields, to be selected.
+
+The list is in the form of single numbers or of two numbers separated by a _-_ character. Multiple single columns or ranges can be selected by separating them with commas. Either the first or the last number can be omitted, indicating that the cut starts at the beginning of the line or that it ends at the end of the line. Characters and fields in each line are numbered starting at 1. 
+
+When the _-f_ option is used, indicating that cut is to count fields rather than characters, a delimiter other than the default tab character can be specified with the -d option. The _-s_ option causes _cut_ to ignore lines that don't contain the specified delimiter. This option can be useful, for example, for ignoring header lines in a table.
+
+### Combining Files with paste
+
+Usage: `paste -[options] files`
+
+The _paste _command allows you to combine fields from several files into one larger file. Unlike the join command, which does a database-style merging of two files, _paste _is a purely mechanical combination of files. Lines are combined based solely on their line number in each file: i.e., the first line of file] is pasted next to the first line of file2, regardless of the content of the lines. Pasted data is separated by a tab character unless another delimiter is specified with the _-d_ option. With the _-s_ option and only one input filename, paste joins all the lines in the input file into one long line.
+
+_paste _can prepare datafiles to be read by data-analysis applications. If you have a group of files in the same format and you have used other filter commands to remove corresponding information from each of them, you can prepare one input file that allows you to plot the corresponding information from each of the files without reading them independently. In a previous example, we used piped commands to extract a column from a table in a complicated output file:
+
+`head -167 protein1.pka | tail -100 | cut -c30-39 > protein1.pka.data`
+
+If you have eight similar output files for proteins 1-8, you can process them all in the same way and
+then paste the results that you're interested in comparing into one big datafile:
+
+`paste protein*.pka.data > allproteins.pka.data`
+
+Each individual file in this example might look something like this:
+
+* 3.8
+* 12.0
+* 10.8
+* 4.4
+* 4.0
+* 6 .3
+* 7 .9
+
+Each number represents the computed pKa value of one amino acid in a protein. If you have several sets of results that can be meaningfully combined into a table, paste creates a simple tab-delimited table that looks like this:
+
+* 3.8 3 .2 3.6
+* 12.0 12.9 12. 5
+* 10.8 10.9 11.0
+* 4.4 4.2 4 .5
+* 4.0 3.9 4 .2
+* 6.3 6.5 6.2
+* 7.9 7.5 8.0
+
+It's up to you, however, to understand how your data can be meaningfully combined into a table and to use the paste command correctly to get the result you want.
+
+### Merging Datafiles with join
+
+Usage: `join -[options] file1, file2`
+
+_join _merges two files based on the contents of a specified join field, where lines from the two files having the same value in the join field are assumed to correspond. Files are assumed to have a tabular format consisting of fields and a consistent field separator, and are assumed to be sorted in increasing order of their join fields.
+
+Command-line options for join include:
+_-1 fieldnum_ Uses the specified field number as the join field in file 1
+
+_-2 fieldnum_ Uses the specified field as the join field in file 2
+
+_-t character_ Uses the specified character as the delimiter throughout the join operation
+
+_-e string_ Replaces empty output fields with the specified string
+
+_-afilenum_ Produces output for each unpairable line in the specified file; can be specified for both input files; fields belonging to the other output file are empty
+
+_-v filenum_ Produces output only for unpairable lines in the specified file
+
+_-o list_ Constructs the output lines from the list of specified fields, where the format of the field list is
+filenum.fieldnum; multiple items in the list can be separated by commas or whitespace
+
+_join _is quite useful for constructing data tables from multiple files, and a sequence of join operations can construct a complicated file. In a simple example, there are three files:
+
+FILE 1: _mustelidae.color_
+* badger black
+* ermine white
+* long-tailed tan
+* otter brown
+* stoat tan
+
+FILE 2: _mustelidae.prey_
+* ermine mouse
+* badger mole
+* stoat vole
+* otter fish
+* long-tailed mouse
+
+FILE 3: _mustelidae.habitat_
+* river otter
+* snowfield ermine
+* prairie long-tailed
+* forest badger
+* plains stoat
+
+First, combine mustelidae.color and mustelidae.prey. The field both have in common is the name
+of the animal, which is the first field in each file. mustelidae.prey isn't yet sorted. The form of the
+join command needed is:
