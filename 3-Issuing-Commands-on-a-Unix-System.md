@@ -16,10 +16,10 @@ Usage: `apropos name`
 
 For instance, if you're concerned about disk usage on your system, you can enter apropos usage. The output of this command on our PC running Red Hat Linux is:
 
-* du (1) - summarize disk usage
-* getrlimit, getrusage, setrlimit (2) - get/set resource limits and usage
-* quota (1) - display disk usage and limits
-* quotacheck (8) - scan a file system for disk usages
+`du (1) - summarize disk usage`
+`getrlimit, getrusage, setrlimit (2) - get/set resource limits and usage`
+`quota (1) - display disk usage and limits`
+`quotacheck (8) - scan a file system for disk usages`
 
 _apropos _doesn't always produce such brief and informative output. Entering a smart combination of keywords is (as always with such searches) the key to getting the output you want. If you want a predictable listing of Unix commands, it's probably best to pick up a comprehensive Unix book or use your colleagues on the interwebs.
 
@@ -244,22 +244,31 @@ The _cut _command outputs selected parts of each line of an input file. A line i
 
 For example, say you have a file called _sequence_data.txt_ that contains the following:
 
-_ATC TAC_
-_ATG CCC_
-_GAT TCC_
+`ATC TAC`
+
+`ATG CCC`
+
+`GAT TCC`
 
 Here's how to use cut to output the first character of each line in the file:
 
 `cut -c 1 sequence_data.txt`
-* A
-* A
-* G
+
+`A`
+
+`A`
+
+`G`
+
 And here's how to output only the second column (field 2) of the file:
 
 `cut -f 2 sequence_dat.txt`
-* TAC
-* CCC
-* TCC
+
+`TAC`
+
+`CCC`
+
+`TCC`
 
 Portions of each defined line can be selected by character number in the line with the _-c_ option, or by field with the _-f_ option. Fields are stretches of characters within a line that are defined by delimiters. The most obvious delimiter for use within the text of a file is simply the space character, but other characters can be used as well. Fields are different from columns, which are strictly defined by numbering each character in the input line.
 
@@ -286,23 +295,35 @@ then paste the results that you're interested in comparing into one big datafile
 
 Each individual file in this example might look something like this:
 
-* 3.8
-* 12.0
-* 10.8
-* 4.4
-* 4.0
-* 6 .3
-* 7 .9
+`3.8`
+
+`12.0`
+
+`10.8`
+
+`4.4`
+
+`4.0`
+
+`6.3`
+
+`7.9`
 
 Each number represents the computed pKa value of one amino acid in a protein. If you have several sets of results that can be meaningfully combined into a table, paste creates a simple tab-delimited table that looks like this:
 
-* 3.8 3 .2 3.6
-* 12.0 12.9 12. 5
-* 10.8 10.9 11.0
-* 4.4 4.2 4 .5
-* 4.0 3.9 4 .2
-* 6.3 6.5 6.2
-* 7.9 7.5 8.0
+`3.8 3 .2 3.6`
+
+`12.0 12.9 12. 5`
+
+`10.8 10.9 11.0`
+
+`4.4 4.2 4 .5`
+
+`4.0 3.9 4 .2`
+
+`6.3 6.5 6.2`
+
+`7.9 7.5 8.0`
 
 It's up to you, however, to understand how your data can be meaningfully combined into a table and to use the paste command correctly to get the result you want.
 
@@ -331,26 +352,105 @@ filenum.fieldnum; multiple items in the list can be separated by commas or white
 _join _is quite useful for constructing data tables from multiple files, and a sequence of join operations can construct a complicated file. In a simple example, there are three files:
 
 FILE 1: _mustelidae.color_
-* badger black
-* ermine white
-* long-tailed tan
-* otter brown
-* stoat tan
+
+`mustelidae.color:`
+
+`badger black`
+
+`ermine white`
+
+`long-tailed tan`
+
+`otter brown`
+
+`stoat tan`
 
 FILE 2: _mustelidae.prey_
-* ermine mouse
-* badger mole
-* stoat vole
-* otter fish
-* long-tailed mouse
+
+`mustelidae.prey:`
+
+`ermine mouse`
+
+`badger mole`
+
+`stoat vole`
+
+`otter fish`
+
+`long-tailed mouse`
 
 FILE 3: _mustelidae.habitat_
-* river otter
-* snowfield ermine
-* prairie long-tailed
-* forest badger
-* plains stoat
 
-First, combine mustelidae.color and mustelidae.prey. The field both have in common is the name
-of the animal, which is the first field in each file. mustelidae.prey isn't yet sorted. The form of the
-join command needed is:
+`mustelidae.habitat:`
+
+`river otter`
+
+`snowfield ermine`
+
+`prairie long-tailed`
+
+`forest badger`
+
+`plains stoat`
+
+First, combine _mustelidae.color _and _mustelidae.prey_. The field both have in common is the name of the animal, which is the first field in each file. _mustelidae.prey_ isn't yet sorted. The form of the join command needed is:
+
+`sort mustelidae.prey | join mustelidae.color - > outfile`
+
+which produces the following output:
+
+`badger bl ack mole`
+
+`ermine white mouse`
+
+`long-tailed tan mouse`
+
+`otter brown fish`
+
+`stoat tan vole`
+
+Now combine the resulting file with _mustelidae.habitat_. If you want the resulting output to be in the form _habitat __animal __prey_ _color_, use the command construct:
+
+`sort -k2 must eli dae . habitat I join -1 2 -2 1 -o 1.1,2.1,2.3,2.2 - outfile`
+
+This operates on the standard input and the output file from the previous step to produce the output:
+
+`forest badger mole black`
+
+`snowfield ermine mouse white`
+
+`prairie long-tailed mouse tan`
+
+`river ot t er fish brown`
+
+`plains stoat vole tan`
+
+### Sorting Files with sort
+
+Usage: `sort - [general options ] -o[outfile] -[key interpretation options ] -t [char] -k [keydef]...[filenames]`
+
+The _sort _command can sort a single file, sort a group of files and simultaneously merge them into a single file, or check a file for sortedness. This function has many applications in data processing. Each line in the file is treated as a single field by default, but keys can also be defined by the user on the command line.
+
+The main options for sort are:
+_-c_ Tests a file for sortedness based on the user-selected options
+_-m_ Merges several input fi les
+_-u_ Displays only one instance of lines that compare as equal
+_-o outfile_ Sends the output to a file instead of sending it to standard output
+_-t char_ Uses the specified character to delimit fields 
+
+Options that determine how keys are interpreted can be used as global options, but they can also be used as flags on a particular key. The key interpretation options for sort are:
+
+_-b_ Ignores leading or trailing whitespace in a sort key.
+
+_-r_ Reverses the sort order for a particular key.
+
+_-d_ Uses "dictionary order" in making comparisons; i.e., characters other than letters, digits, and whitespace are ignored.
+
+_-f_ Reclassifies lowercase letters as uppercase for the purpose of making comparisons. Normally, L and l would be separated from each other due to being in uppercase and lowercase character sets; with the _-f_ flag, all L's end up together, whether capitalized or not.
+
+### Specifying sort keys
+
+Key definitions are arguments of the _-k_ option. The form of a key definition is p_ositionl_, _position2_. Each is a numerical value that specifies where within the line the key starts and ends. Positions can have the form _field.character_, where _field _specifies the field position in the input line, and _character _specifies the position of the starting character of the key within its individual field. If the key is flagged with one of the key interpretation options, the form of the key is _field.character[flags]_. If the key interpretation option isn't applied to the whole sort, but merely to one key, then it's appended to the key definition without a preceding hyphen.
+
+
+
