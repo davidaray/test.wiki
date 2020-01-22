@@ -1,3 +1,59 @@
+## Logging on to _quanah_ or _ivy_
+
+There are various ways to log on to our HPCC. You can do this through the terminal (for Mac or *nix systems), a Unix emulator (CYGWIN) or you can use an SSH client. For simplicity we will use the BitVise SSH Client that has a bundled FTP client. For Mac people you can use your terminal and Filezilla.
+
+1] Download and install the appropriate SSH/FTP combo.
+
+Windows: https://www.bitvise.com/ 
+
+Mac: http://sourceforge.net/projects/filezilla/files/FileZilla_Client/3.14.1/FileZilla_3.14.1_macosx-x86.app.tar.bz2/download?nowrap
+
+2] Set up and save your profile on the SSH client Host Name. 
+
+There are two choices of clusters to use: quanah is newer, faster, and has more processors but it’s also used more and has a limited wall time, which limits how long you can run any given job. It’s also usually busier, limiting whether or not you can get processors to use. Ivy is older, slower, and has fewer processors but I have my own queues that do not have wall time limits.
+
+If you can, and there are processors available, choose quanah. If not, go with Ivy and use any of my queues, Chewie, Yoda, and R2D2.
+
+Specific instructions are available at: http://www.depts.ttu.edu/hpcc/userguides/index.php#quanah & 
+http://www.depts.ttu.edu/hpcc/userguides/general_guides/login_general.php.
+
+Use these instructions but substitute ‘ivy’ for ‘quanah’ if you’re using Hrothgar.
+Save your profile and connect.
+The same information can be used to save a profile on your FTP client (Filezilla)
+For Macs, in your terminal: 
+
+`ssh <eraider user name>@quanah.hpcc.ttu.edu` 
+
+or 
+
+`ssh <eraider user name>@ivy.hpcc.ttu.edu `
+
+This guide will refer to quanah for the rest of the text but you can generally just substitute ivy for quanah if you need to.
+
+## Getting off the head node
+
+Now that we are logged on, you should notice that we are on the head node.
+
+`quanah:$`
+
+Do not perform any analyses on the head node. It is a crime punishable by death. It slows everyone down on the entire system. ONE of the ways to move off of the head node is to request an interactive session (via qlogin),
+ 
+`qlogin -q omni -P quanah -pe sm 1` 
+
+Notice the change in your command prompt. This tells you that you’re are working from a compute node. The change will be something like this:
+
+`quanah:$`	to	`compute-20-10:$`
+
+If no nodes are available to use for qlogin, you will get a message saying your qlogin job failed. In this case, you can try doing a qlogin on Hrothgar, or a different Quanah queue. 
+
+`ssh hrothgar`
+
+`qlogin –q Chewie –P communitycluster –pe sm 1`
+
+You can also check the status of your job request via: 
+
+`qstat`
+
 ## Filesystem basics
 
 All computer filesystems, whether on Unix systems or desktop PCs, are basically the same. Files are named locations on the computer's storage device. Each filename is a pointer to a discrete object with a beginning and end, whether it's a program that can be executed or simply a set of data that can be read by a program. Directories or folders are containers in which files can be grouped. Computer filesystems are organized hierarchically, with a root directory that branches into subdirectories and subdirectories of subdirectories.
