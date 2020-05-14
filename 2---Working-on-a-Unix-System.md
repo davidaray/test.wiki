@@ -1,6 +1,6 @@
 ## Logging on to _quanah_ or _ivy_
 
-There are various ways to log on to our HPCC. You can do this through the terminal (for Mac or *nix systems), a Unix emulator (CYGWIN) or you can use an SSH client. For simplicity we will use the BitVise SSH Client that has a bundled FTP client. For Mac people you can use your terminal and Filezilla.
+There are various ways to log on to TTU's HPCC. You can do this through the terminal (for Mac or *nix systems), a Unix emulator (CYGWIN) or you can use an SSH client. For simplicity we will use the BitVise SSH Client that has a bundled FTP client. For Mac people you can use your terminal and Filezilla.
 
 1] Download and install the appropriate SSH/FTP combo.
 
@@ -72,7 +72,7 @@ The nature of the filesystem hierarchy means that you already have a powerful in
 
 ### Moving around the directory hierarchy
 
-Like all modern operating systems, the file hierarchy on a Unix system is structured as a tree. You may be used to this from PC operating systems. Open one folder, and there can be files and more folders inside it, layered as deep as you want to go. There is a root directory, designated as/. The root directory branches into a finite number of files and subdirectories. On a well-organized system, each of these subdirectories contains files and other subdirectories pertaining to a particular topic or system function.
+Like all modern operating systems, the file hierarchy on a Unix system is structured as a tree. You may be used to this from PC operating systems. Open one folder, and there can be files and more folders inside it, layered as deep as you want to go. There is a root directory, designated as /. The root directory branches into a finite number of files and subdirectories. On a well-organized system, each of these subdirectories contains files and other subdirectories pertaining to a particular topic or system function.
 
 Of course, there's nothing inside your computer that really looks like a tree. Files are stored on various media-most commonly the hard disk, which is a recordable device that lives in your computer. As its name implies, the hard disk is really a disk. And the tree structure that you perceive in Unix is simply a way of indexing what is on that disk or on other devices such as CDs, floppy disks, and Zip disks, or even on the disks of every machine in a group of networked computers. Unix has extensive networking capabilities that allow devices on networked computers to be mounted on other computers over the network. Using these capabilities, the filesystems of several networked computers can be indexed as if they were one larger, seamless filesystem.
 
@@ -125,59 +125,59 @@ In a typical genome sequencing and assembly project you will encounter several f
 
 Assuming you're working on the TTU HPCC and keeping your files on the /lustre/work/ system, your file hierarchy would look something like this:
 
-/lustre/work/<your username>/species_x_assembly
+/lustre/work/your username/species_x_assembly
 
-/lustre/work/<your username>/species_x_assembly/info
+/lustre/work/your username/species_x_assembly/info
 
-/lustre/work/<your username>/species_x_assembly/info/readme.txt
+/lustre/work/your username/species_x_assembly/info/readme.txt
 
-/lustre/work/<your username>/species_x_assembly/raw_reads
+/lustre/work/your username/species_x_assembly/raw_reads
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/illumina
+/lustre/work/your username/species_x_assembly/raw_reads/illumina
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/illumina/file1_R1.fastq.gz
+/lustre/work/your username/species_x_assembly/raw_reads/illumina/file1_R1.fastq.gz
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/illumina/file1_R2.fastq.gz
+/lustre/work/your username/species_x_assembly/raw_reads/illumina/file1_R2.fastq.gz
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/illumina/file2_R1.fastq.gz
+/lustre/work/your username/species_x_assembly/raw_reads/illumina/file2_R1.fastq.gz
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/illumina/file2_R2.fastq.gz
-
-and so on....
-
-/lustre/work/<your username>/species_x_assembly/raw_reads/pacbio
-
-/lustre/work/<your username>/species_x_assembly/raw_reads/pacbio/file1.fastq.gz
-
-/lustre/work/<your username>/species_x_assembly/raw_reads/pacbio/file2.fastq.gz
+/lustre/work/your username/species_x_assembly/raw_reads/illumina/file2_R2.fastq.gz
 
 and so on....
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/nanopore
+/lustre/work/your username/species_x_assembly/raw_reads/pacbio
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/nanopore/file1.fastq.gz
+/lustre/work/your username/species_x_assembly/raw_reads/pacbio/file1.fastq.gz
 
-/lustre/work/<your username>/species_x_assembly/raw_reads/nanopore/file2.fastq.gz
+/lustre/work/your username/species_x_assembly/raw_reads/pacbio/file2.fastq.gz
 
 and so on....
 
-/lustre/work/<your username>/species_x_assembly/assemblies
+/lustre/work/your username/species_x_assembly/raw_reads/nanopore
 
-/lustre/work/<your username>/species_x_assembly/assemblies/unicycler_assemblies
+/lustre/work/your username/species_x_assembly/raw_reads/nanopore/file1.fastq.gz
 
-/lustre/work/<your username>/species_x_assembly/assemblies/unicycler_assemblies/k25
+/lustre/work/your username/species_x_assembly/raw_reads/nanopore/file2.fastq.gz
 
-/lustre/work/<your username>/species_x_assembly/assemblies/unicycler_assemblies/k25/file1.fa
+and so on....
 
-/lustre/work/<your username>/species_x_assembly/assemblies/unicycler_assemblies/k25/file2.txt
+/lustre/work/your username/species_x_assembly/assemblies
+
+/lustre/work/your username/species_x_assembly/assemblies/unicycler_assemblies
+
+/lustre/work/your username/species_x_assembly/assemblies/unicycler_assemblies/k25
+
+/lustre/work/your username/species_x_assembly/assemblies/unicycler_assemblies/k25/file1.fa
+
+/lustre/work/your username/species_x_assembly/assemblies/unicycler_assemblies/k25/file2.txt
 
 and so on...
 
-/lustre/work/<your username>/species_x_assembly/scripts
+/lustre/work/your username/species_x_assembly/scripts
 
-/lustre/work/<your username>/species_x_assembly/scripts/SNP_discovery
+/lustre/work/your username/species_x_assembly/scripts/SNP_discovery
 
-/lustre/work/<your username>/species_x_assembly/scripts/SNP_discovery/<various directories and files>
+/lustre/work/your username/species_x_assembly/scripts/SNP_discovery/<various directories and files>
 
 and so on...
 
