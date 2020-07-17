@@ -1,6 +1,23 @@
+# This will serve as your introduction to working on a linux computer system. Please go through this carefully or you WILL get lost down the road.  
+
+## A note on formatting
+
+Throughout this tutorial, You will notice various text formats. If there is a command you need to type, it will typically be formatted as:
+
+`type this command`
+
+If I'm trying to represent output you should be seeing on your screen, it will be formatted as:
+
+```
+This is stuff you should see
+on your screen.
+```
+
+Sometimes I'll combine the two. You'll get used to it.
+
 ## Logging on to _quanah_ or _ivy_
 
-There are various ways to log on to TTU's HPCC. You can do this through the terminal (for Mac or *nix systems), a Unix emulator (CYGWIN) or you can use an SSH client. For simplicity we will use the BitVise SSH Client that has a bundled FTP client. For Mac people you can use your terminal and Filezilla.
+There are various ways to log on to TTU's HPCC. You can do this through the terminal (for Mac or *nix systems), a Unix emulator (CYGWIN) or you can use an SSH client. For simplicity we will use the BitVise SSH Client that has a bundled FTP client. For Mac people you can use your terminal and Filezilla. Before you can do any of this, you should have completed 
 
 1] Download and install the appropriate SSH/FTP combo.
 
@@ -17,9 +34,8 @@ If you can, and there are processors available, choose quanah. If not, go with I
 Specific instructions are available at: http://www.depts.ttu.edu/hpcc/userguides/index.php#quanah & 
 http://www.depts.ttu.edu/hpcc/userguides/general_guides/login_general.php.
 
-Use these instructions but substitute ‘ivy’ for ‘quanah’ if you’re using Hrothgar.
-Save your profile and connect.
-The same information can be used to save a profile on your FTP client (Filezilla)
+Use these instructions but substitute ‘ivy’ for ‘quanah’ if you’re using Hrothgar. Save your profile and connect. The same information can be used to save a profile on your FTP client (Filezilla).
+
 For Macs, in your terminal: 
 
 `ssh <eraider user name>@quanah.hpcc.ttu.edu` 
@@ -42,7 +58,15 @@ Do not perform any analyses on the head node. It is a crime punishable by death.
 
 Notice the change in your command prompt. This tells you that you’re are working from a compute node. The change will be something like this:
 
-`quanah:$`	to	`compute-20-10:$`
+```
+quanah:$
+```	
+
+to	
+
+```
+compute-20-10:$
+```
 
 If no nodes are available to use for qlogin, you will get a message saying your qlogin job failed. In this case, you can try doing a qlogin on Hrothgar, or a different Quanah queue. 
 
